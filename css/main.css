@@ -1,0 +1,117 @@
+:root {
+  --purple: #9260e8;
+  --white: white;
+  --cyan: #48d0b7;
+  --dark-grey: #3a3a3a;
+  --pink: #cf468d;
+  --light-grey: #a2a2a2;
+  --font: Poppins;
+  --h1: 42px;
+  --h2: 32px;
+  --h3: 26px;
+  --h4: 18px;
+  --h5: 14px;
+  --h6: 12px;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--purple);
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.hidden,
+a {
+  color: var(--white);
+  font-family: var(--font);
+  text-decoration: none;
+}
+
+.hidden,
+a:hover {
+  color: var(--cyan);
+}
+
+.hero {
+  width: 100%;
+  position: relative;
+  background-color: var(--purple);
+}
+
+.wave {
+  width: 100%;
+}
+.trial {
+  background-color: var(--cyan);
+  color: var(--white);
+  border: none;
+  border-radius: 99999px;
+  padding: 5px 15px;
+  font-family: var(--font);
+}
+
+h1 {
+  color: var(--white);
+  font-family: var(--font);
+}
+
+.unicorn-ai {
+  position: absolute;
+  right: 40px;
+  bottom: -15px;
+  display: none;
+}
+
+.t-hero {
+  color: var(--white);
+  font-family: var(--font);
+}
+
+.t1 {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media screen and (width > 604px) {
+  .hidden {
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    width: 90%;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .unicorn-ai {
+    display: block;
+    width: 35%;
+  }
+}
+
+@media screen and (width > 1024px) {
+  .hidden {
+    display: flex;
+    gap: 10px;
+    width: 25%;
+  }
+
+  .burger {
+    display: none;
+  }
+}
