@@ -54,6 +54,7 @@ a:hover {
 .wave {
   width: 100%;
 }
+
 .trial {
   background-color: var(--cyan);
   color: var(--white);
@@ -87,6 +88,45 @@ h1 {
   gap: 20px;
 }
 
+.pfooter {
+  color: #a2a2a2;
+  font-family: var(#a2a2a2);
+  font-weight: 500;
+}
+
+.titrefooter {
+  color: var(--dark-grey);
+  font-weight: bold;
+  font-family: var(--font);
+}
+
+.txtfooter {
+  color: var(--light-grey);
+  font-weight: 400;
+  font-family: var(--light-grey);
+}
+
+.boxfooter {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 40px;
+}
+
+.imgfoot {
+  display: none;
+}
+.gridfooter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
 @media screen and (width >= 768px) {
   .hidden {
     display: flex;
@@ -103,6 +143,11 @@ h1 {
     display: block;
     width: 35%;
   }
+
+  .gridfooter {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+  }
 }
 
 @media screen and (width >= 1024px) {
@@ -114,5 +159,16 @@ h1 {
 
   .burger {
     display: none;
+  }
+
+  .imgfoot {
+    display: block;
+    width: 130px;
+    height: 130px;
+  }
+
+  .minotaure {
+    display: flex;
+    flex-direction: row;
   }
 }
