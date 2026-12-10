@@ -12,6 +12,7 @@
   --h4: 18px;
   --h5: 14px;
   --h6: 12px;
+  --p: 16px;
 }
 
 body {
@@ -70,7 +71,7 @@ h1 {
 .unicorn-ai {
   position: absolute;
   right: 40px;
-  bottom: -15px;
+  bottom: 20px;
   display: none;
 }
 
@@ -86,7 +87,7 @@ h1 {
   gap: 20px;
 }
 
-@media screen and (width > 604px) {
+@media screen and (width >= 768px) {
   .hidden {
     display: flex;
     justify-content: end;
@@ -104,7 +105,7 @@ h1 {
   }
 }
 
-@media screen and (width > 1024px) {
+@media screen and (width >= 1024px) {
   .hidden {
     display: flex;
     gap: 10px;

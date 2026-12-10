@@ -1,0 +1,25 @@
+.avantages {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 10px 40px;
+}
+
+.titre-avantage {
+  font-weight: bold;
+  font-family: var(--font);
+  color: var(--dark-grey);
+}
+
+.t-avantage {
+  font-family: var(--font);
+  color: var(--dark-grey);
+}
+
+@media screen and (width >= 768px) {
+  .avantages {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: auto;
+  }
+}
