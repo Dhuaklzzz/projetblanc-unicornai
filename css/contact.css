@@ -1,0 +1,106 @@
+.formcontact {
+  background: linear-gradient(270deg, #6062e8 0%, #523682 100%);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  align-items: start;
+}
+
+input {
+  padding: 12px;
+  font-family: var(--font);
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.freetrial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.h2form {
+  color: var(--dark-grey);
+  font-family: var(--font);
+  font-weight: bold;
+}
+
+.pform {
+  color: var(--dark-grey);
+  font-family: var(--font);
+  font-weight: 400;
+}
+
+.name {
+  display: flex;
+  gap: 20px;
+}
+
+.input {
+  border-radius: 4px;
+  color: var(--light-grey);
+  font-family: var(--font);
+}
+
+.register {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+textarea {
+  color: var(--light-grey);
+  border-radius: 4px;
+  padding: 6px;
+  font-family: var(--font);
+  width: 100%;
+}
+
+.email {
+  width: 70%;
+  display: flex;
+}
+
+button {
+  align-self: self-end;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  border: none;
+  font-family: var(--font);
+  color: var(--dark-grey);
+  font-weight: bold;
+}
+
+.checkbox-item {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px;
+}
+
+.check {
+  width: 20px;
+  border: none;
+  border-radius: 4px;
+  accent-color: white;
+  height: 20px;
+}
+
+@media screen and (width >= 768px) {
+  .formcontact {
+    width: 75%;
+    border-radius: 24px;
+    padding: 30px;
+  }
+}
+
+@media screen and (width >= 1024px) {
+  .formcontact {
+    width: 50%;
+  }
+}

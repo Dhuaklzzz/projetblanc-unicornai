@@ -1,17 +1,17 @@
-.recentblog {
+.blog {
   display: grid;
   grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
-  gap: 20px;
+  gap: 40px;
   padding: 30px;
 }
 
 .img1 {
   background-image: url(/assets/background1.png);
-  padding: 30px 50px;
   border-radius: 12px;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 12px;
 }
 
 .blogh1 {
@@ -35,7 +35,7 @@
 
 .img2 {
   background-image: url(/assets/background2.png);
-  padding: 30px 50px;
+  padding: 12px;
   border-radius: 12px;
   display: flex;
   justify-content: center;
@@ -44,7 +44,7 @@
 
 .img3 {
   background-image: url(/assets/background3.png);
-  padding: 30px 50px;
+  padding: 12px;
   border-radius: 12px;
   display: flex;
   justify-content: center;
@@ -53,7 +53,7 @@
 
 .img4 {
   background-image: url(/assets/background4.png);
-  padding: 30px 50px;
+  padding: 12px;
   border-radius: 12px;
   display: flex;
   justify-content: center;
@@ -62,7 +62,7 @@
 
 .img5 {
   background-image: url(/assets/background5.png);
-  padding: 30px 50px;
+  padding: 12px;
   border-radius: 12px;
   display: flex;
   justify-content: center;
@@ -90,4 +90,85 @@
   color: #565656;
   font-family: var(--font);
   font-weight: 400;
+}
+
+.testimonial {
+  background-color: var(--purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.bigtext {
+  color: white;
+  font-family: var(--font);
+  font-weight: bold;
+  padding: 30px;
+  width: 50%;
+  position: relative;
+}
+
+.g1 {
+  position: absolute;
+  left: -90px;
+  height: 50px;
+}
+
+.txttestimonial {
+  text-align: center;
+  word-spacing: 5px;
+}
+
+.g2 {
+  justify-self: self-end;
+  position: absolute;
+  right: -70px;
+  height: 50px;
+}
+
+.profil {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding: 12px;
+  gap: 20px;
+}
+
+.infoprofil {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  color: white;
+  font-family: var(--font);
+  font-weight: bold;
+}
+
+.info {
+  color: white;
+  font-family: var(--font);
+  font-weight: 400;
+}
+
+.pp {
+  height: 70px;
+  width: 70px;
+}
+
+@media screen and (width >=768px) {
+  .blog {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+  }
+}
+
+@media screen and (width >= 1024px) {
+  .blog {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
 }
